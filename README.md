@@ -1,7 +1,8 @@
 # Hi, I'm Aminenur 👋
 
-Backend developer with 1.5+ years of experience building scalable REST APIs and multitenant SaaS systems.  
-Currently exploring AI integrations — working with OpenAI API and RAG pipelines alongside my core Node.js stack.
+Backend Developer focused on building scalable REST APIs, multi-tenant SaaS architectures, and backend systems using Node.js and TypeScript.
+
+I also develop AI-powered applications using OpenAI API and RAG architectures, integrating AI capabilities into real-world products.
 
 ---
 
